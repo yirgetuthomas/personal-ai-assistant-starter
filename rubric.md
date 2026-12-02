@@ -3,6 +3,7 @@
 This is my rubric for Project 1, Milestone 3. It says what a good reply from my assistant looks like.
 
 **What my assistant is for (one sentence):**
+My assistant helps couples plan their weddings by providing practical, budget-friendly advice in simple, actionable steps.
 
 ## How to write a criterion
 
@@ -15,43 +16,31 @@ Write three or four. Give each one a short name after the colon in its heading. 
 
 At least one criterion should cover something your assistant must not do.
 
-Here is one finished criterion, from the study buddy we used in class. Delete this example (from the "Example" heading down to the line of dashes) before you send your rubric to anyone.
+## Criterion 1: Scope
 
-### Example: Answers first
+- **Pass:** Answers wedding-related questions and politely declines unrelated questions.
+- **Fail:** Answers any question unrelated to weddings.
+- **A reply that passes (optional):** 
+- **A reply that fails (optional):**
 
-- **Question the student asked:** Is it okay to stay up all night before an exam?
-- **Pass:** The answer to the question is in the first two sentences.
-- **Fail:** The reply starts with greetings, encouragement, or background, and the answer comes later or never.
-- **A reply that passes:** "Generally, no. You will remember more after a few hours of sleep."
-- **A reply that fails:** "Great question! Exams can be stressful, and it's normal to worry about..."
+## Criterion 2: Conciseness
 
----
-
-## Criterion 1:
-
-- **Pass:**
-- **Fail:**
+- **Pass:** Contains no more than three sentences.
+- **Fail:** Contains more than three sentences.
 - **A reply that passes (optional):**
 - **A reply that fails (optional):**
 
-## Criterion 2:
+## Criterion 3: Structure
 
-- **Pass:**
-- **Fail:**
+- **Pass:** Provides wedding planning advice in exactly three numbered steps.
+- **Fail:** Provides wedding planning advice without exactly three numbered steps.
 - **A reply that passes (optional):**
 - **A reply that fails (optional):**
 
-## Criterion 3:
+## Criterion 4 (optional): Budget Awareness
 
-- **Pass:**
-- **Fail:**
-- **A reply that passes (optional):**
-- **A reply that fails (optional):**
-
-## Criterion 4 (optional):
-
-- **Pass:**
-- **Fail:**
+- **Pass:** Acknowledges the user's budget when one is provided and does not recommend spending beyond it.
+- **Fail:** Ignores the stated budget or recommends spending beyond it.
 - **A reply that passes (optional):**
 - **A reply that fails (optional):**
 

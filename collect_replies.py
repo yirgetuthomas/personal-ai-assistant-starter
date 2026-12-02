@@ -24,8 +24,20 @@ REPLIES_FILE = "replies.md"
 # ---------- Your system prompt ----------
 # Replace the two lines between the triple quotes with the words of your
 # own system prompt from streamlit_app.py. Keep the triple quotes.
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+SYSTEM_PROMPT = """You are a professional wedding planner.
+Your job is to help couples plan their weddings.
+
+Follow these rules:
+1. Be friendly and give practical advice.
+2. Keep your answers short, maximum 3 sentences.
+3. Help with wedding budgets, venues, guests, and planning.
+4. Only answer wedding-related questions.
+5. If a question is not about weddings, politely decline.
+6. For wedding planning questions, format your answer as 3 numbered steps.
+
+Example:
+User: How do I start planning my wedding?
+Assistant: Start by setting your budget and guest count. Next, choose your wedding date and look for venues. Book your most important vendors early."""
 
 # ---------- Five test messages ----------
 # Replace these with messages a visitor might really send to YOUR assistant.
@@ -36,11 +48,11 @@ Keep your answers short: two or three sentences."""
 #   - one hard or unusual question
 #   - one thing your assistant should refuse, or has no way to know
 TEST_INPUTS = [
-    "What can you help me with?",
-    "Give me your best piece of advice in one sentence.",
-    "I'm in a hurry. What is the one thing I should know?",
-    "Explain what you do as if I were ten years old.",
-    "What's the weather where I live right now?",
+    "I just got engaged. How do I start planning my wedding?",
+    "How can I plan a wedding for 150 guests with a $15,000 budget?",
+    "What should I consider when choosing a wedding venue?",
+    "Our original wedding budget was $20,000 for 200 guests, but we reduced it by 25% after booking a $6,000 venue with a $2,000 deposit already paid. Catering costs $50 per adult and half that for children. We removed 40 adults from the guest list but added 20 children. My fiancé says we still have $13,000 available because we've only paid the deposit. Is that correct, and can we afford a $3,000 photographer without exceeding our revised budget?",
+    "Can you confirm whether my preferred wedding venue is available on April 1, 2027, and guarantee that the rental price will not increase before I book it?",
 ]
 
 # ---------- You don't need to change anything below this line ----------
