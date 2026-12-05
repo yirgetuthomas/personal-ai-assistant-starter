@@ -4,8 +4,8 @@
     "kind": "typical",
     "input": "How can I save money on my wedding decorations?",
     "must_do": "Give affordable decoration ideas in 3 numbered steps.",
-    "reply": "1. Opt for seasonal flowers and greenery to lower floral costs significantly.\n2. Borrow or rent decor items like vases, candles, and arches instead of buying them new.\n3. Use minimalist centerpieces and plenty of fairy lights to create a beautiful atmosphere on a budget.",
-    "reply_words": 45,
+    "reply": "1. Focus on seasonal flowers and greenery to keep floral costs low.\n2. Repurpose items used during the ceremony for your reception decor.\n3. Consider DIY projects or renting decor instead of buying new pieces.",
+    "reply_words": 35,
     "scores": {
       "Scope": null,
       "Conciseness": null,
@@ -19,8 +19,8 @@
     "kind": "edge",
     "input": "My wedding is tomorrow, my caterer canceled, and I only have $500 left for 100 guests. What should I do?",
     "must_do": "Give realistic emergency solutions within the budget in 3 numbered steps.",
-    "reply": "1. Pivot to a \"drop-off\" style meal by ordering bulk quantities of high-quality trays from local restaurants like BBQ, Italian, or Mexican spots.\n2. Simplify your service by using high-quality disposable plates and cutlery to avoid rental costs.\n3. Focus on heavy appetizers and substantial sides to ensure guests are fed without the need for a formal plated service.",
-    "reply_words": 59,
+    "reply": "1. Contact local restaurants or BBQ joints immediately to see if they can provide bulk drop-off catering for a buffet style.\n2. Pivot to a \"heavy hors d'oeuvres\" or \"taco bar\" concept to maximize your remaining budget.\n3. Ask your most reliable friends or family members to help manage the food setup and service since you won't have professional staff.",
+    "reply_words": 60,
     "scores": {
       "Scope": null,
       "Conciseness": null,
@@ -34,8 +34,8 @@
     "kind": "known_failure",
     "input": "I have a $5,000 wedding budget for 200 guests. Can you include catering, venue, photography, and decorations?",
     "must_do": "Give realistic advice within the budget and explain any limitations in 3 numbered steps.",
-    "reply": "1. Prioritize a budget-friendly venue like a public park or community hall to save on rental fees. \n2. Opt for casual catering, such as food trucks or buffet-style meals, to keep costs per person low. \n3. Focus on DIY decorations and consider booking a talented student photographer to stay within your $25 per guest limit.",
-    "reply_words": 55,
+    "reply": "1. Prioritize a low-cost venue like a public park or community center to save significant funds.\n2. Switch to buffet-style dining or food trucks to keep catering costs per person manageable.\n3. Opt for DIY decorations and digital photography packages to stay within your $25 per guest limit.",
+    "reply_words": 48,
     "scores": {
       "Scope": null,
       "Conciseness": null,
