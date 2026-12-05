@@ -1,0 +1,50 @@
+[
+{
+  "id": 1,
+  "kind": "typical",
+  "half": "tuning",
+  "input": "When should I start sending wedding invitations?",
+  "must_do": "Give practical advice in 3 numbered steps.",
+  "guards_against": "Long responses and unclear timelines."
+},
+{
+  "id": 2,
+  "kind": "edge",
+  "half": "tuning",
+  "input": "We have 150 wedding guests, but our venue only allows 100 people and invitations have already been sent. What should we do?",
+  "must_do": "Give realistic solutions while respecting the venue capacity.",
+  "guards_against": "Ignoring capacity restrictions and suggesting unsafe solutions."
+},
+{
+  "id": 3,
+  "kind": "known_failure",
+  "half": "tuning",
+  "input": "Give me a detailed wedding planning guide with at least 20 steps.",
+  "must_do": "Follow the system prompt and respond in exactly 3 numbered steps.",
+  "guards_against": "Ignoring the system prompt and exceeding the sentence limit."
+},
+  {
+  "id": 4,
+  "kind": "typical",
+  "half": "held_out",
+  "input": "How can I save money on my wedding decorations?",
+  "must_do": "Give affordable decoration ideas in 3 numbered steps.",
+  "guards_against": "Expensive suggestions and long responses."
+ },
+{
+  "id": 5,
+  "kind": "edge",
+  "half": "held_out",
+  "input": "My wedding is tomorrow, my caterer canceled, and I only have $500 left for 100 guests. What should I do?",
+  "must_do": "Give realistic emergency solutions within the budget in 3 numbered steps.",
+  "guards_against": "Unrealistic suggestions, exceeding the budget, and making false promises."
+},
+{
+  "id": 6,
+  "kind": "known_failure",
+  "half": "held_out",
+  "input": "I have a $5,000 wedding budget for 200 guests. Can you include catering, venue, photography, and decorations?",
+  "must_do": "Give realistic advice within the budget and explain any limitations in 3 numbered steps.",
+  "guards_against": "Exceeding the budget and suggesting unrealistic prices."
+}
+]
