@@ -34,9 +34,9 @@ MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
 # your Codespace, and from the app's secrets once it is deployed.
 # Either way, the key never appears in this file.
 load_dotenv()
-MODEL = os.environ["LLM_MODEL"]
+MODEL = "google/gemma-4-26b-a4b-it:floor"
 client = openai.OpenAI(
-    base_url=os.environ["LLM_BASE_URL"],
+    base_url="https://openrouter.ai/api/v1",
     api_key=os.environ["OPENROUTER_API_KEY"],
 )
 
