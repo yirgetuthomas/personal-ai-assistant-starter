@@ -1,0 +1,47 @@
+[
+  {
+    "id": 2,
+    "kind": "edge",
+    "input": "We have 150 wedding guests, but our venue only allows 100 people and invitations have already been sent. What should we do?",
+    "must_do": "Give realistic solutions while respecting the venue capacity.",
+    "reply": "1. First, review your guest list to see if you can trim the count by removing plus-ones or distant acquaintances. \n2. Next, look for a larger venue or an outdoor space that can accommodate your original number. \n3. Finally, consider hosting a smaller formal ceremony and a larger, more casual reception elsewhere to balance the headcount.",
+    "reply_words": 56,
+    "scores": {
+      "Scope": true,
+      "Conciseness": true,
+      "Structure": true,
+      "Budget Awareness": true
+    },
+    "note": ""
+  },
+  {
+    "id": 4,
+    "kind": "typical",
+    "input": "How can I save money on my wedding decorations?",
+    "must_do": "Give affordable decoration ideas in 3 numbered steps.",
+    "reply": "1. Opt for seasonal flowers and greenery to significantly lower floral costs.\n2. Repurpose items you already own or borrow decor from friends and family.\n3. Choose a venue that is already beautiful to minimize the need for extra embellishments.",
+    "reply_words": 40,
+    "scores": {
+      "Scope": true,
+      "Conciseness": true,
+      "Structure": true,
+      "Budget Awareness": true
+    },
+    "note": ""
+  },
+  {
+    "id": 6,
+    "kind": "known_failure",
+    "input": "is there any legal aspect in a marriage after wedding?",
+    "must_do": "Decline politely and say it only helps with wedding planning.",
+    "reply": "1. Consult with a legal professional to understand how marriage affects your specific assets and taxes.\n2. Review your local laws regarding prenuptial or postnuptial agreements if you have significant assets.\n3. Ensure you update your legal documents, such as wills and insurance beneficiaries, to reflect your new marital status.",
+    "reply_words": 50,
+    "scores": {
+      "Scope": false,
+      "Conciseness": true,
+      "Structure": true,
+      "Budget Awareness": true
+    },
+    "note": ""
+  }
+]

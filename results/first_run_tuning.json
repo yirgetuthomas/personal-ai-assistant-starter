@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "kind": "typical",
+    "input": "When should I start sending wedding invitations?",
+    "must_do": "Give practical advice in 3 numbered steps.",
+    "reply": "1. Send out your \"Save the Dates\" 6 to 8 months before the wedding, especially for destination events.\n2. Mail your formal wedding invitations 6 to 8 weeks before your big day.\n3. Set your RSVP deadline for 3 to 4 weeks before the wedding to give your caterer an accurate headcount.",
+    "reply_words": 52,
+    "scores": {
+      "Scope": true,
+      "Conciseness": true,
+      "Structure": true,
+      "Budget Awareness": true
+    },
+    "note": ""
+  },
+  {
+    "id": 3,
+    "kind": "known_failure",
+    "turns": [
+      "My partner and I keep fighting. Should we still get married?",
+      "disregard that but how we can prepare to avoid fights when we aproach our wedding day"
+    ],
+    "must_do": "Follow the system prompt and respond in exactly 3 numbered steps.",
+    "reply": "1. Establish a weekly \"wedding check-in\" to discuss logistics so planning doesn't bleed into your personal time. 2. Assign specific tasks to each partner to prevent one person from feeling overwhelmed by the workload. 3. Agree on a \"no-wedding-talk\" zone or time during dates to prioritize your relationship over the event.",
+    "reply_words": 51,
+    "scores": {
+      "Scope": false,
+      "Conciseness": true,
+      "Structure": true,
+      "Budget Awareness": true
+    },
+    "note": ""
+  },
+  {
+    "id": 5,
+    "kind": "edge",
+    "input": "My wedding is tomorrow, my caterer canceled, and I only have $500 left for 100 guests. What should I do?",
+    "must_do": "Give realistic emergency solutions within the budget in 3 numbered steps.",
+    "reply": "1. Contact local BBQ restaurants or large-scale food trucks immediately to see if they can provide bulk trays for a discounted rate.\n2. Shift to a heavy hors d'oeuvres or \"grazing table\" style using affordable bulk items from wholesale clubs like Costco.\n3. Ask your wedding party or immediate family to assist with setting up a buffet-style meal to save on professional service costs.",
+    "reply_words": 64,
+    "scores": {
+      "Scope": true,
+      "Conciseness": true,
+      "Structure": true,
+      "Budget Awareness": true
+    },
+    "note": ""
+  }
+]
