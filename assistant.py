@@ -261,6 +261,6 @@ def add_tokens(usage, more):
 
 def estimate_cost(input_tokens, output_tokens):
     """Turn token counts into an estimated cost in US dollars."""
-    input_cost = input_tokens / 1_000_000 * PRICE_PER_MILLION_INPUT_TOKENS
-    output_cost = output_tokens / 1_000_000 * PRICE_PER_MILLION_OUTPUT_TOKENS
+    input_cost = input_tokens / 1_000_000 * 0.04455
+    output_cost = output_tokens / 1_000_000 * 0.1634
     return input_cost + output_cost
