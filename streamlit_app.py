@@ -66,7 +66,7 @@ def show_cost():
 
 show_cost()
 
-user_text = st.chat_input("Say something")
+user_text = st.chat_input("Let's plan your big day...")
 if user_text:
     st.session_state.messages.append({"role": "user", "content": user_text})
     st.chat_message("user").write(user_text)
