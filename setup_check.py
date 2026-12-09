@@ -60,9 +60,9 @@ provider = urlparse(base_url).hostname
 
 # 2. Use the saved key, or ask for one and save it to .env
 key = saved.get("LLM_API_KEY")
-if not key and saved.get("OPENROUTER_API_KEY"):
+if not key and saved.get("LLM_API_KEY"):
     # Older copies of this project saved the key under this name.
-    key = saved["OPENROUTER_API_KEY"]
+    key = saved["LLM_API_KEY"]
     save("LLM_API_KEY", key)
     print("✅ Your saved key now has the name LLM_API_KEY in .env.")
 
